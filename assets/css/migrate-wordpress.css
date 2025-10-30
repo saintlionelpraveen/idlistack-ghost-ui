@@ -1,0 +1,68 @@
+.migrate-form-section {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 2rem;
+  background: #f9fafb;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.migrate-title {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.migrate-input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.migrate-input:focus {
+  border-color: #ff00c3;
+  outline: none;
+}
+
+.btn {
+  background-color: #ff009d;
+  color: #fff;
+  padding: 0.8rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #b30095;
+}
+
+.msg-success, .msg-error {
+  display: none;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.msg-success {
+  color: green;
+}
+
+.msg-error {
+  color: red;
+}

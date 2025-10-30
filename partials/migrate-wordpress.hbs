@@ -1,0 +1,29 @@
+<section class="migrate-form-section">
+  <h2 class="migrate-title">Migration of WordPress</h2>
+
+  <form class="migrate-form" id="migrateForm" data-members-form="custom">
+   
+
+    
+    <input type="url" name="site_url" placeholder="Enter your existing site URL" class="migrate-input" required>
+
+    <input type="text" name="admin_id" placeholder="Enter your Admin ID" class="migrate-input" required>
+
+    <input type="password" name="admin_password" placeholder="Enter your Admin Password" class="migrate-input" required>
+
+    <input type="email" name="email" placeholder="Enter your Email Address" class="migrate-input" required>
+
+    <button type="submit" class="btn btn--brand">
+      <span>Submit Request</span>
+    </button>
+
+    <div class="msg-success">✅ Thank you! Your migration request has been submitted.</div>
+    <div class="msg-error">❌ Sorry, something went wrong. Please try again.</div>
+  </form>
+</section>
+
+<!-- Link CSS -->
+<link rel="stylesheet" href="{{asset "css/migrate-wordpress.css"}}">
+
+<!-- Link JS -->
+<script src="{{asset "js/migrate-wordpress.js"}}"></script>

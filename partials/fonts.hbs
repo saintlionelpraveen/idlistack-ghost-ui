@@ -1,0 +1,72 @@
+{{!-- Typography --}}
+{{#if @custom.font_family}}
+  {{#match @custom.font_family "!=" "System font"}}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  {{/match}}
+
+  {{!-- System font --}}
+  {{#match @custom.font_family "System font"}}
+    {{!-- It's the default settings, browser fonts are used --}}
+    {{!-- -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji"; --}}
+  {{/match}}
+
+  <style> 
+    body { 
+      --font-headings: var(--gh-font-heading, var(--font-system));
+      --font-body: var(--gh-font-heading, var(--font-system));
+    }
+  </style>
+
+  {{!-- Figtree --}}
+  {{#match @custom.font_family "Figtree"}}
+    <link rel="preload stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" 
+          as="style" onload="this.onload=null;this.rel='stylesheet'" crossorigin>
+    <style>body { --font-body: var(--gh-font-body, 'Figtree'), sans-serif; --font-headings: var(--gh-font-heading, 'Figtree'), sans-serif; }</style>
+  {{/match}}
+
+  {{!-- Space Grotesk --}}
+  {{#match @custom.font_family "Space Grotesk"}}
+    <link rel="preload stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" 
+          as="style" onload="this.onload=null;this.rel='stylesheet'" crossorigin>
+    <style>body { --font-body: var(--gh-font-body, 'Space Grotesk'), sans-serif; --font-headings: var(--gh-font-heading, 'Space Grotesk'), sans-serif; }</style>
+  {{/match}}
+
+  {{!-- Outfit --}}
+  {{#match @custom.font_family "Outfit"}}
+    <link rel="preload stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" 
+          as="style" onload="this.onload=null;this.rel='stylesheet'" crossorigin>
+    <style>body { --font-body: var(--gh-font-body, 'Outfit'), sans-serif; --font-headings: var(--gh-font-heading, 'Outfit'), sans-serif; }</style>
+  {{/match}}
+
+  {{!-- Inter --}}
+  {{#match @custom.font_family "Inter"}}
+    <link rel="preload stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" 
+          as="style" onload="this.onload=null;this.rel='stylesheet'" crossorigin>    
+    <style>body { --font-body: var(--gh-font-body, 'Inter'), sans-serif; --font-headings: var(--gh-font-heading, 'Inter'), sans-serif;}</style>
+  {{/match}}
+
+  {{!-- Kreon --}}
+  {{#match @custom.font_family "Kreon"}}
+    <link rel="preload stylesheet" href="https://fonts.googleapis.com/css2?family=Kreon:wght@400;500;600;700&display=swap" 
+          as="style" onload="this.onload=null;this.rel='stylesheet'" crossorigin>
+    <style>body { --font-body: var(--gh-font-body, 'Kreon'), sans-serif; --font-headings: var(--gh-font-heading, 'Kreon'), sans-serif; }</style>
+  {{/match}}
+
+  {{!-- Quicksand --}}
+  {{#match @custom.font_family "Quicksand"}}
+    <link rel="preload stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" 
+          as="style" onload="this.onload=null;this.rel='stylesheet'" crossorigin>
+    <style>body { --font-body: var(--gh-font-body, 'Quicksand'), sans-serif; --font-headings: var(--gh-font-heading, 'Quicksand'), sans-serif; }</style>
+  {{/match}}
+
+  {{!-- Azeret Mono --}}
+  {{#match @custom.font_family "Azeret Mono"}}
+    <link rel="preload stylesheet" href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;500;600;700&display=swap" 
+          as="style" onload="this.onload=null;this.rel='stylesheet'" crossorigin>
+    <style> 
+      body { --font-body: var(--gh-font-body, 'Azeret Mono'), monospace; --font-headings: var(--gh-font-heading, 'Azeret Mono'), monospace; } 
+      body h1, body h2, body h3 { font-weight: var(--font-weight-extra-bold); }
+    </style>
+  {{/match}}
+{{/if}}
