@@ -4,6 +4,8 @@
 {{#is "home"}}
   {{>hero}}
 {{/is}}
+{{> "infinite-cards"}}
+
 
 {{!-- Everything in a container --}}
 <div class="container wrapper">
@@ -24,6 +26,7 @@
     {{!-- Pagination --}}
     {{> pagination type="load-more"}}
   </section>
+  
 
   {{!-- Blog section - rendered if the /blog/ page has the tag #home-blog --}}
   {{#get "posts" filter="tag:hash-blog" include="tags,authors,tiers" limit="3"}}
@@ -42,5 +45,6 @@
       </section>
     {{/if}}
   {{/get}}
+  
 
 </div>

@@ -1,7 +1,7 @@
 {{!-- Post Card --}}
 <article class="resource-card{{#if feature_image}} has-img{{else}} no-image{{/if}}{{#if featured}} is-featured{{/if}}{{#if class}} {{class}}{{/if}} js-resource-card"
   data-image-style="{{@custom.resources_card_image}}" data-tags="{{#foreach tags}}{{slug}}{{#unless @last}},{{/unless}}{{/foreach}}" data-show="true"> 
-  
+  <article class="resource-card..." style="--card-index: {{@index}}"></article>
   {{!-- Feature Image --}}
   {{#if feature_image}}
     <a href="{{url}}">
@@ -39,16 +39,33 @@
       {{/if}}
       {{#foreach tags limit="3"}}
       {{/foreach}}{{#has tag="migrate"}}
-  <a href="/migrate-{{slug}}/" 
-     style="--color:{{accent_color}};" 
-     class="resource-card__tags check-login">
-     Migrate
-  </a>
-  <a href="/new-site-{{slug}}/" 
-     style="--color:{{accent_color}};" 
-     class="resource-card__tags check-login">
-     New site
-  </a>
+ <a href="/migrate-{{slug}}/" 
+   style="color:#000000; border-radius:50px; padding:6px 12px; transition:0.3s; text-decoration:none;background-color:#944acc;" 
+   class="resource-card__tags check-login">
+   Migrate
+</a>
+
+<a href="/new-site-{{slug}}/" 
+   style="color:#000000; border-radius:50px; padding:6px 12px; transition:0.3s; text-decoration:none; background-color:#e9bbe1;" 
+   class="resource-card__tags check-login">
+   New site
+</a>
+
+<style>
+.migrate-btn:hover
+ {
+  background-color: #dcb7d1;  /* background turns black on hover */
+  color: #ffffff;             /* text turns white */
+  transform: scale(1.05);     /* small zoom effect */
+}
+.newsite-btn:hover {
+  background-color: #b993d2;  /* background turns black on hover */
+  color: #ffffff;             /* text turns white */
+  transform: scale(1.05);     /* small zoom effect */
+}
+
+</style>
+
 {{/has}}
 
 

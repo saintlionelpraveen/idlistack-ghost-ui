@@ -22,7 +22,7 @@
         {{/if}}
         
         {{!-- Show the member subscription  --}}
-        {{> member-subscription}}
+        {{!-- {{> member-subscription}} --}}
       {{/foreach}}
     </div>
 
@@ -34,12 +34,12 @@
       {{> member-profile}}
 
       {{!-- Show the member subscription  --}}
-      {{> member-subscription}}
+      {{!-- {{> member-subscription}} --}}
     </div>
     
     {{!-- Members tiers --}}
-    <h3 class="text-center m-t-lg m-b is-upgrade">{{t "Choose a plan"}}</h3>
-    {{> member-tiers type="paid"}}
+    {{!-- <h3 class="text-center m-t-lg m-b is-upgrade">{{t "Choose a plan"}}</h3>
+    {{> member-tiers type="paid"}} --}}
 
   {{else}}
 
@@ -50,7 +50,7 @@
 </div>
 
 {{#contentFor "scripts"}}
-  <script>
+  {{!-- <script>
     const onDataPlanSwitch = (value) => {
       document.querySelector('.js-membership').setAttribute('data-plan-type', value);
     };
@@ -62,5 +62,5 @@
         plan.setAttribute('data-discount', `${discount}%`);
       }
     })
-  </script>
+  </script> --}}
   {{/contentFor}}

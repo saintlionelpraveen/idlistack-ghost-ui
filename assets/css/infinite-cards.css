@@ -1,0 +1,108 @@
+/* assets/css/infinite-cards.css */
+.infinite-cards-wrapper {
+  width: 100%;                     /* take full available width */
+  max-width: 1200px;               /* ✅ limit width for large screens */
+  margin: 0 auto;                  /* ✅ center it (adds equal space on left/right) */
+  padding: 80px 80px 100px 20px;  /* top, right, bottom, left */
+  background: var(--accent-color);
+  white-space: unset;
+  box-sizing: border-box;          /* ensures padding doesn’t expand total width */
+  transition: all 0.1s ease-in-out; /* ✅ smooth resizing transitions */
+}
+
+
+.infinite-cards-container {
+  display: inline-flex;
+  gap: 40;
+  width: min-content;
+  animation: scrollInfinite 8s linear infinite;
+  padding: 10px 10px 10px 10px;
+}
+@keyframes scrollUShape {
+  0%   { transform: translateX(0) translateY(0); }
+  20%  { transform: translateX(-20%) translateY(40px); }
+  40%  { transform: translateX(-40%) translateY(60px); }
+  60%  { transform: translateX(-60%) translateY(40px); }
+  80%  { transform: translateX(-80%) translateY(20px); }
+  100% { transform: translateX(-100%) translateY(0); }
+}
+/* 🎞️ U-shaped motion */
+@keyframes scrollUShape {
+  0% {
+    transform: translateX(0) translateY(0);
+  }
+  25% {
+    transform: translateX(-25%) translateY(30px); /* goes down */
+  }
+  50% {
+    transform: translateX(-50%) translateY(60px); /* bottom of U */
+  }
+  75% {
+    transform: translateX(-75%) translateY(30px); /* going up */
+  }
+  100% {
+    transform: translateX(-100%) translateY(0); /* back to top */
+  }
+}
+
+
+.infinite-cards-container:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scrollInfinite {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.scroll-card {
+  flex: 0 0 240px;
+  height: 150px;
+  width: 1px;
+  margin-right: 20px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: rgba(253, 217, 240, 0.247);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: relative;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(217, 70, 239, 0.25);
+   display: flex;
+  justify-content: center; /* ✅ horizontal center */
+  align-items: center;    /* ✅ vertical center */
+}
+
+.scroll-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px rgba(217, 70, 239, 0.6), 0 12px 30px rgba(0, 0, 0, 0.5);
+  z-index: 10;
+  transform: scale(1.05);
+  transition: transform 0.4s ease;
+}
+
+.scroll-card img {
+  width: 50%;
+  height: 50%;
+  object-fit: contain;
+  background: rgba(255, 255, 255, 0);
+  transition: transform 0.5s ease;
+  display: block;
+  margin: 0 auto; /* ✅ centers horizontally */
+}
+
+
+.scroll-card:hover img {
+  transform: scale(1.06);
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .scroll-card {
+    flex: 0 0 200px;              /* cleaner flex shorthand */
+    height: 270px;
+    margin-right: 20px;           /* 500px was too large — looks more natural */
+    transition: all 0.4s ease-in-out; /* ✅ smooth transition on resize or hover */
+    scroll-snap-align: center;    /* helps smooth horizontal scroll snapping */
+  }
+}

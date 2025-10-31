@@ -1,0 +1,40 @@
+{{!< default}}
+
+<head>
+  <link rel="stylesheet" href="{{asset "css/migrate-wp.css"}}">
+</head>
+
+<main class="signup-page flex flex-cc" data-image-style="right" id="migratePageRoot">
+  {{#if @member.paid}}
+    <script>window.location = '{{@site.url}}';</script>
+  {{else if @member}}
+    <script>window.location = '/account/';</script>
+  {{else}}
+    <div class="signup-page__content">
+      <a href="{{@site.url}}" class="signup-page__brand">
+        {{#if @site.logo}}
+          {{> image image_type="site" image_class="lazyload" image_url=@site.logo size_s=true }}
+        {{else}}
+          {{@site.title}}
+        {{/if}}
+      </a>
+
+      <div class="signup-page__box">
+        <h1 class="signup-page__title">Welcome to Migration</h1>
+        <p id="form-input-label" class="opacity-080">You’re about to start migrating: <strong id="migrateSlug">—</strong></p>
+
+        <a id="migrateSignIn" href="/signin/" class="btn-signin">Sign In to Continue</a>
+      </div>
+    </div>
+
+    {{#page}}
+      {{#if feature_image}}
+        <figure class="signup-page__media">
+          {{> image picture_class="h-100 w-100" image_type="post" image_class="lazyload" image_url=feature_image size_s=true size_m=true size_l=true size_xl=true}}
+        </figure>
+      {{/if}}
+    {{/page}}
+  {{/if}}
+</main>
+
+<script src="{{asset "js/migrate-wp.js"}}"></script>
