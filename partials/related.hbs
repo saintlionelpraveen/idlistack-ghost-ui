@@ -1,8 +1,8 @@
 {{!-- Related Posts --}}
-{{!-- {{#if tags}} --}}
+{{!-- {{#if tags}}
   {{#get "posts" include="tags,authors,tiers" limit="5" filter="tags:[{{post.tags}}]+id:-{{post.id}}" as |related|}}
     {{#if posts}}
-      {{!-- <div class="related-posts radius-double p-lg flex-1 self-align-start">
+      <div class="related-posts radius-double p-lg flex-1 self-align-start">
         <span class="section-title sm m-b uppercase">{{t "Read next"}}</span>
         <div class="post-list m-b-sm">
           {{#foreach related}}
@@ -12,7 +12,7 @@
             </a>
           {{/foreach}}
         </div>
-      </div> --}}
+      </div>
     {{/if}}
   {{/get}}
-{{!-- {{/if}} --}}
+{{/if}} --}}

@@ -38,7 +38,8 @@
         <span class="resource-card__featured" aria-label="{{t "Featured"}}">{{>icon size="sm" name="bolt"}}</span>
       {{/if}}
       {{#foreach tags limit="3"}}
-      {{/foreach}}{{#has tag="migrate"}}
+      {{/foreach}}
+      {{!-- {{#has tag="migrate"}}
   <a href="/migrate-{{slug}}/" 
      style="--color:{{accent_color}};" 
      class="resource-card__tags check-login">
@@ -49,7 +50,7 @@
      class="resource-card__tags check-login">
      New site
   </a>
-{{/has}}
+{{/has}} --}}
 
 
     </div>

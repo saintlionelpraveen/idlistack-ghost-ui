@@ -7,6 +7,11 @@
     <div id="hero-input-label" class="hero__description">
       {{#if @custom.cta_description}}{{{@custom.cta_description}}}{{else}}{{@site.description}}{{/if}}
     </div>
+
+<div class="spacer-lg">
+<button class="join-beta-btn">Join the Beta</button>
+</div>
+    
     
     {{!-- CTA button --}}
     {{#match @custom.cta_button_link "subscribe-form"}}

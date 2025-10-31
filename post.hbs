@@ -20,7 +20,19 @@
     <article class="{{post_class}} content post-access-{{visibility}}">
       {{content}}
     </article>
+   {{!-- show "Migration" button only on posts whose slug is exactly "migration" --}}
+   <center>
+   {{#has tag="migrate"}}
+  <a class="action-btn migration-btn" href="/registration" role="button" aria-label="Migrate">
+    Migration
+  </a>
 
+  <a class="action-btn launch-btn" href="/registration/" role="button" aria-label="Launch new site">
+    Launch new site
+  </a>
+{{/has}}
+</center>
+<hr>
     {{!-- Elements for posts (not pages) --}}
     {{#is "post"}}
       {{!-- Tags --}}

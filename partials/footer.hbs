@@ -19,7 +19,7 @@
 
 
         {{!-- Footer subscribe --}}
-        {{#if @site.members_enabled}}
+        {{!-- {{#if @site.members_enabled}}
           {{#unless @site.members_invite_only}}
             {{#unless member}}
               {{> subscribe-form
@@ -31,7 +31,7 @@
               }}
             {{/unless}}
           {{/unless}}
-        {{/if}}
+        {{/if}} --}}
       </div>
 
       <div class="col-xs-12 col-md-4 m-b footer-nav">
@@ -41,9 +41,9 @@
           {{navigation}}
 
           {{!-- Secondary navigation --}}
-          {{#if @site.secondary_navigation}}
-            {{navigation type="secondary"}}
-          {{/if}}
+          {{!-- {{#if @site.secondary_navigation}} --}}
+            {{!-- {{navigation type="secondary"}} --}}
+          {{!-- {{/if}} --}}
         </div>
       </div>
 
