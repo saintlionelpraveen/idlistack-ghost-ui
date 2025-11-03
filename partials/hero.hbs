@@ -1,9 +1,11 @@
 <div class="hero is-home flex flex-col{{#if class}} {{class}}{{/if}}" data-cover-image="{{#if @site.cover_image}}true{{else}}false{{/if}}"
   data-image-style="{{#if @custom.hero_image_style}}{{@custom.hero_image_style}}{{else}}{{/if}}">
+<img src="{{feature_image}}" alt="{{title}}" class="hero__feature-image">
 
   {{!-- Hero Content --}}
   <div class="hero__content flex flex-col">
-    <h1 div id="hero-input-label" class="hero__title">{{#if @custom.cta_headline}}{{{@custom.cta_headline}}}{{else}}{{@site.title}}{{/if}}</h1>
+    {{!-- <h1 div id="hero-input-label" class="hero__title">{{#if @custom.cta_headline}}{{{@custom.cta_headline}}}{{else}}{{@site.title}}{{/if}}</h1> --}}
+    <h3 div id="hero-input-label" class="hero__title">Tech That Gives You Damn</h3>
     <div id="hero-input-label" class="hero__description">
       {{#if @custom.cta_description}}{{{@custom.cta_description}}}{{else}}{{@site.description}}{{/if}}
     </div>

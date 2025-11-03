@@ -1,35 +1,19 @@
 button {
+  background-color: #7e57c2;        /* normal purple */
+  color: #ffffff;                   /* white text */
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 28px;
   border: none;
-  margin: 0;
-  padding: 0;
-  width: auto;
-  overflow: visible;
-  background: var(--color-transparent);
+  border-radius: 8px;
   cursor: pointer;
+  transition: all 0.3s ease-in-out; /* smooth hover */
+  box-shadow: 0 4px 10px rgba(126, 87, 194, 0.3);
+}
 
-  /* inherit font & color from ancestor */
-  color: inherit;
-  font: inherit;
-
-  /* custom style */
-  padding: 8px 16px;
-  border-radius: var(--global-radius);
-  background-color: hsla(var(--color-bg-base-reverse)/10%);
-  font-weight: var(--font-weight-semi-bold);
-
-  /* Normalize `line-height`. Cannot be changed from `normal` in Firefox 4+. */
-  line-height: normal;
-
-  /* Corrects font smoothing for webkit */
-  -webkit-font-smoothing: inherit;
-  -moz-osx-font-smoothing: inherit;
-
-  /* Corrects inability to style clickable `input` types in iOS */
-  -webkit-appearance: button;
-
-  /* Remove excess padding and border in Firefox 4+ */
-  &::-moz-focus-inner {
-    border: 0;
-    padding: 0;
-  }
+/* Hover: lighter purple */
+button:hover {
+  background-color: #b388ff;        /* 💜 light purple hover */
+  box-shadow: 0 6px 16px rgba(179, 136, 255, 0.4);
+  transform: translateY(-2px);      /* small lift-up on hover */
 }
